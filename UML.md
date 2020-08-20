@@ -21,3 +21,7 @@ Métodos
 \+ Public <br />
 \- Private <br />
 \# Protected <br />
+
+
+Herencia (extend) <br />
+--------->
