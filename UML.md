@@ -18,6 +18,6 @@ Métodos
 
 
 ### NOTA
-+ Public
-- Private
-\# Protected
+\+ Public <br />
+\- Private <br />
+\# Protected <br />
