@@ -12,8 +12,36 @@ Las clases principales en este patrón son el creador y el producto. El creador 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/creational/abstractfactory/abstractfactory.png)
 
 ## Builder
+
+Usado para permitir la creación de una variedad de objetos complejos desde un objeto fuente (Producto), el objeto fuente se compone de una variedad de partes que contribuyen individualmente a la creación de cada objeto complejo a través de un conjunto de llamadas secuenciales a una implementación específica que extienda la clase Abstract Builder. Así, cada implementación existente de Abstract Builder construirá un objeto complejo Producto de una forma diferente deseada.
+
+Abstrae el proceso de creación de un objeto complejo, centralizando dicho proceso en un único punto, de tal forma que el mismo proceso de construcción pueda crear representaciones diferentes.
+
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/creational/builder/builder.png)
 
 
 ## Prototype
+
+Tiene como finalidad crear nuevos objetos clonando una instancia creada previamente. Este patrón especifica la clase de objetos a crear mediante la clonación de un prototipo que es una instancia ya creada. La clase de los objetos que servirán de prototipo deberá incluir en su interfaz la manera de solicitar una copia, que será desarrollada luego por las clases concretas de prototipos.
+
+Si el costo de la creación de un nuevo objeto es grande y la creación es intensivo en recursos, clonamos el objeto.
+El patrón de diseño Prototype funciona para esto. Permite que un objeto pueda crear una copia de si mismo sin conocer su clase o ningún detalle sobre cómo crearlos.
+
+La jerarquía de prototipos debe ofrecer la posibilidad de clonar un elemento y esta operación puede no ser sencilla de implementar. Por otro lado, si la clonación se produce frecuentemente, el coste puede ser importante.
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/creational/prototype/prototype.png)
+
 ## Singleton
+
+Permite restringir la creación de objetos pertenecientes a una clase o el valor de un tipo a un único objeto. Su intención consiste en garantizar que una clase solo tenga una instancia y proporcionar un punto de acceso global a ella.
+
+Las situaciones más habituales de aplicación de este patrón son aquellas en las que dicha clase controla el acceso a un recurso físico único (como puede ser el ratón o un archivo abierto en modo exclusivo) o cuando cierto tipo de datos debe estar disponible para todos los demás objetos de la aplicación (base de datos).
+
+El patrón singleton provee una única instancia global gracias a que:
+
+* La propia clase es responsable de crear la única instancia.
+* Permite el acceso global a dicha instancia mediante un método de clase.
+* Declara el constructor de clase como privado para que no sea instanciable directamente.
+* Al estar internamente autoreferenciada, en lenguajes como Java, el recolector de basura no actúa.
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/creational/singleton/singleton.png)
