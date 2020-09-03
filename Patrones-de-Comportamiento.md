@@ -17,7 +17,14 @@ Las ventajas de este patrón son:
 
 Por otra parte presenta el inconveniente de no garantizar la recepción. Dado que las peticiones no tienen un receptor explícito, no hay garantías de que sean manejadas. La petición puede alcanzar el final de la cadena sin haber sido procesada.
 
-1. Command
+![chain of responsability](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/chainofresponsability/chainofresponsability.png)
+
+## Command
+
+Permite solicitar una operación a un objeto sin conocer realmente el contenido de esta operación, ni el receptor real de la misma. Para ello se encapsula la petición como un objeto, con lo que además facilita la parametrización de los métodos.
+
+![command](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/command/command.png)
+
 1. Interpreter
 1. Iteractor
 1. Mediator
