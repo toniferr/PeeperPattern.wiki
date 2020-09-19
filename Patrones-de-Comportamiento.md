@@ -31,32 +31,56 @@ Permite solicitar una operación a un objeto sin conocer realmente el contenido 
 
 ## Iteractor
 
+Según el libro de GoF, podemos utilizarlo cuando necesitemos recorrer secuencialmente los objetos de un elemento agregado sin exponer su representación interna.
+
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/iterator/iterator.png)
 
 ## Mediator
+
+Una de las ventajas que ofrece la programación orientada a objetos (POO) es la posibilidad de reutilizar el código fuente, pero a medida que creamos objetos que se interrelacionan entre sí es menos probable que un objeto pueda funcionar sin la ayuda de otros.
+
+Para evitar esto podemos utilizar el patrón Mediator, en el que se define una clase que hará de mediadora encapsulando la comunicación entre los objetos, evitándose con ello la necesidad de que lo hagan directamente entre sí.
 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/mediator/mediator.png)
 
 ## Memento
 
+Este patrón de diseño es útil cuando manejamos un objeto que necesitaremos restaurar a estados anteriores (como por ejemplo cuando utilizamos la función de deshacer en un procesador de textos).
+
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/memento/memento.png)
 
 ## Observer
+
+El patrón Observer puede ser utilizado cuando hay objetos que dependen de otro, necesitando ser notificados en caso de que se produzca algún cambio en él.
 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/observer/observer.png)
 
 ## State
 
+Este patrón resulta útil cuando necesitamos que un objeto se comporte de forma diferente dependiendo del estado interno en el que se encuentre en cada momento.
+
+Según el siguiente diagrama en UML podemos apreciar que el objeto cuyo estado es susceptible de cambiar (Contexto) contendrá una referencia a otro objeto que define los distintos tipos de estado en que se puede encontrar.
+
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/state/state.png)
 
 ## Strategy
+
+Podemos hacer uso de este patrón para crear un objeto que pueda comportarse de formas diferentes (lo cual se definirá en el momento de su instanciación o creación).
 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/strategy/strategy.png)
 
 ## Template method
 
+Este sencillo patrón resulta útil en casos en los que podamos implementar en una clase abstracta el código común que será usado por las clases que heredan de ella, permitiéndoles que implementen el comportamiento que varía mediante la reescritura (total o parcial) de determinados métodos.
+
+La diferencia con la forma común herencia y sobreescritura de los métodos abstractos estriba en que la clase abstracta contiene un método denominado 'plantilla' que hace llamadas a los que han de ser implementados por las clases que hereden de ella.
+
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/templatemethod/templatemethod.gif)
 
 ## Visitor
+
+Según el libro de GoF este patrón permite añadir funcionalidades a una clase sin tener que modificarla, siendo usado para manejar algoritmos, relaciones y responsabilidades entre objetos.
+
+Así pues, nos resultará útil cuando necesitemos realizar operaciones distintas y no relacionadas sobre una estructura de objetos, aunque si lo utilizamos y luego tenemos que modificar alguna de las clases implicadas, hemos de tener en cuenta que se produce cierto nivel de acoplamiento entre ellas.
 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/visitor/visitor.png)
