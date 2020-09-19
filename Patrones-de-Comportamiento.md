@@ -25,12 +25,36 @@ Permite solicitar una operación a un objeto sin conocer realmente el contenido 
 
 ![command](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/command/command.png)
 
-1. Interpreter
-1. Iteractor
-1. Mediator
-1. Memento
-1. Observer
-1. State
-1. Strategy
-1. Template method
-1. Visitor
+## Interpreter
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/interpreter/interpreter.jpg)
+
+## Iteractor
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/iterator/iterator.png)
+
+## Mediator
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/mediator/mediator.png)
+
+## Memento
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/memento/memento.png)
+
+## Observer
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/observer/observer.png)
+
+## State
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/state/state.png)
+
+## Strategy
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/strategy/strategy.png)
+
+## Template method
+
+## Visitor
+
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/visitor/visitor.png)
