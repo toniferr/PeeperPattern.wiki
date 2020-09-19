@@ -55,6 +55,8 @@ Permite solicitar una operación a un objeto sin conocer realmente el contenido 
 
 ## Template method
 
+![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/templatemethod/templatemethod.gif)
+
 ## Visitor
 
 ![](https://raw.githubusercontent.com/toniferr/PeeperPattern/master/src/main/resources/img/behavioral/visitor/visitor.png)
